@@ -1,0 +1,129 @@
+/* assets/css/style.css */
+/* === RESET & GLOBAL === */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* === NAVBAR === */
+.navbar {
+  background-color: #1F4E79;
+  padding: 12px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.navbar .brand { color: white; font-size: 20px; font-weight: bold; text-decoration: none; margin-left: 0; }
+.navbar a { color: #cce0f5; text-decoration: none; margin-left: 20px; font-size: 14px; }
+.navbar a:hover { color: white; }
+
+/* === CONTAINER === */
+.container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+
+/* === FORM CARD === */
+.form-card {
+  background: white;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 480px;
+  margin: 60px auto;
+}
+.form-card h2 { text-align: center; color: #1F4E79; margin-bottom: 30px; font-size: 24px; }
+
+/* === FORM GROUP === */
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; font-weight: 600; margin-bottom: 6px; color: #444; font-size: 14px; }
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2E75B6;
+  box-shadow: 0 0 5px rgba(46,117,182,0.3);
+}
+.field-error { display: none; color: #dc3545; font-size: 12.5px; margin-top: 5px; }
+.pwd-wrap { position: relative; }
+.pwd-wrap .toggle { position: absolute; right: 12px; top: 12px; cursor: pointer; user-select: none; }
+
+/* === BUTTON === */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+.btn-primary { background-color: #2E75B6; color: white; width: 100%; text-align: center; }
+.btn-primary:hover { background-color: #1F4E79; }
+.btn-danger { background-color: #dc3545; color: white; font-size: 13px; padding: 6px 14px; }
+.btn-danger:hover { background-color: #a71d2a; }
+.btn-success { background-color: #28a745; color: white; font-size: 13px; padding: 6px 14px; }
+.btn-success:hover { background-color: #1e7e34; }
+.btn-warning { background-color: #ffc107; color: #333; font-size: 13px; padding: 6px 14px; }
+.btn-warning:hover { background-color: #e0a800; }
+.btn-secondary { background-color: #6c757d; color: white; text-align: center; }
+.btn-secondary:hover { background-color: #545b62; }
+/* tombol kecil untuk kolom Aksi (harus setelah .btn-primary agar width:auto menang) */
+.btn-sm { font-size: 12px; padding: 5px 10px; width: auto; }
+.actions { white-space: nowrap; }
+.actions .btn + .btn { margin-left: 5px; }
+.form-actions { display: flex; gap: 10px; margin-top: 10px; }
+.form-actions .btn { flex: 1; }
+
+/* === TABLE === */
+.table-wrapper { background: white; border-radius: 10px; padding: 25px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.table-wrapper h2 { margin-bottom: 20px; color: #1F4E79; }
+.table-responsive { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+table thead th { background-color: #1F4E79; color: white; padding: 12px 16px; text-align: left; }
+table tbody tr:nth-child(even) { background-color: #f5f9ff; }
+table tbody td { padding: 11px 16px; border-bottom: 1px solid #eee; }
+
+/* === ALERT === */
+.alert { padding: 12px 18px; border-radius: 6px; margin-bottom: 20px; font-size: 14px; }
+.alert-success { background-color: #d4edda; color: #155724; border-left: 4px solid #28a745; }
+.alert-error   { background-color: #f8d7da; color: #721c24; border-left: 4px solid #dc3545; }
+.alert-info    { background-color: #d1ecf1; color: #0c5460; border-left: 4px solid #17a2b8; }
+.alert-warning { background-color: #fff3cd; color: #856404; border-left: 4px solid #ffc107; }
+
+/* === BADGE === */
+.badge {
+  display: inline-block; padding: 3px 8px; border-radius: 12px;
+  font-size: 12px; font-weight: bold; background-color: #2E75B6; color: white; margin-left: 8px;
+}
+.badge-me { background-color: #28a745; }
+
+/* === DASHBOARD === */
+.stats { display: flex; gap: 15px; margin: 20px 0; flex-wrap: wrap; }
+.stat-box { flex: 1; min-width: 160px; background: #f5f9ff; border-left: 4px solid #2E75B6; border-radius: 6px; padding: 15px; }
+.stat-box .num { font-size: 28px; font-weight: bold; color: #1F4E79; }
+
+/* === LINK TEKS === */
+.text-center { text-align: center; }
+.text-muted { color: #888; }
+.link-secondary { color: #2E75B6; font-size: 14px; }
+.link-secondary:hover { text-decoration: underline; }
+
+/* === RESPONSIF === */
+@media (max-width: 768px) {
+  table { font-size: 12px; }
+  .btn { font-size: 11px; padding: 4px 8px; }
+  .container { padding: 0 10px; }
+  .form-card { margin: 30px 15px; padding: 25px; }
+}
